@@ -146,4 +146,4 @@ My portfolio, case studies and print-ready CV in English and Spanish. There’s 
 
 ## Support my work
 
-If Stackshot or YouTubeTranscriber has saved you time, [sponsor my work on GitHub](https://github.com/sponsors/rubenitx). Your support helps me test fixes and maintain both tools. Bug reports and pull requests are always welcome, too.
+If Stackshot has saved you time, [sponsor my work on GitHub](https://github.com/sponsors/rubenitx). Your support helps me test fixes and release new versions of Stackshot. Bug reports and pull requests are always welcome, too.
