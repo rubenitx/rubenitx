@@ -22,11 +22,9 @@
 
 I’m **Rubén Martínez Bernabe**. At [Egarsat](https://github.com/Egarsat) I build Java and Spring Boot services, Spring Batch jobs and React interfaces. I also work on Liferay portals and study Software Engineering at UOC.
 
-Outside work, I build tools that make it easier to share what’s on your screen or find the part of a video you want to revisit.
+Outside work, I build **[Stackshot](https://github.com/rubenitx/stackshot)**, a free, open-source screenshot tool and screen recorder for Windows.
 
-## Selected work
-
-### Stackshot
+## Stackshot
 
 <a href="https://stackshot.rubenitx.me/">
   <picture>
@@ -37,59 +35,11 @@ Outside work, I build tools that make it easier to share what’s on your screen
 
 Press <kbd>Print Screen</kbd> and select an area. Your capture stays in a floating stack until you’re ready to paste it, annotate it or drag it into a chat. You can also record your screen, hide sensitive details and search past captures by the words in them.
 
-Free and open source for Windows. Everything stays on your PC.
+Stackshot runs locally on Windows. Your screenshots and recordings stay on your PC.
 
 <sub>C# · WinForms · WPF · .NET Framework 4.8</sub>
 
 **[Download for Windows](https://github.com/rubenitx/stackshot/releases/latest)** · [Watch the demo](https://stackshot.rubenitx.me/#video-en) · [Source](https://github.com/rubenitx/stackshot) · [Changelog](https://github.com/rubenitx/stackshot/blob/main/CHANGELOG.md)
-
-### YouTubeTranscriber
-
-<a href="https://yt.rubenitx.me/"><img align="right" width="32%" src="assets/shots/transcriber.jpg" alt="German transcript alongside its Spanish translation" /></a>
-
-Paste a public YouTube link to read a timestamped transcript alongside its translation. When a video has no captions, the app transcribes the audio with `whisper.cpp`.
-
-<sub>Java 21 · Spring Boot · Astro · React</sub>
-
-**[Try it](https://yt.rubenitx.me/)** · [Case study](https://rubenitx.me/work/youtube-transcriber/) · [API](https://github.com/rubenitx/yt-transcriber-api) · [Frontend](https://github.com/rubenitx/yt-transcriber-web)
-
-<br clear="right" />
-
-### SARS-CoV-2 mutation portal
-
-<a href="https://rubenitx.me/work/sars-cov-2/"><img align="right" width="32%" src="assets/shots/sars-portal.jpg" alt="Mutation surveillance portal at Universitat Rovira i Virgili" /></a>
-
-I designed and built the software for an interactive research portal with a team at **Universitat Rovira i Virgili**. The team published the study in the *International Journal of Molecular Sciences* in 2023.
-
-<sub>TypeScript · PHP · Python · D3.js</sub>
-
-**[Case study and demo](https://rubenitx.me/work/sars-cov-2/)** · [Read the paper](https://doi.org/10.3390/ijms24109072)
-
-<br clear="right" />
-
-### FinanceCore
-
-<a href="https://rubenitx.me/work/finance-core/"><img align="right" width="32%" src="assets/shots/financecore.jpg" alt="FinanceCore dashboard showing balances and spending with synthetic data" /></a>
-
-I built a personal finance dashboard for tracking spending, savings goals and investments. The calculation engine runs separately from the web app. The code is private and the demo uses synthetic data.
-
-<sub>React · TypeScript · FastAPI · PostgreSQL</sub>
-
-**[Read the case study](https://rubenitx.me/work/finance-core/)**
-
-<br clear="right" />
-
-### rubenitx.me
-
-<a href="https://rubenitx.me/"><img align="right" width="32%" src="assets/shots/portfolio.jpg" alt="My portfolio homepage and ASCII portrait" /></a>
-
-My portfolio, case studies and print-ready CV in English and Spanish. There’s a little *Godspeed* game hidden in the header, too.
-
-<sub>Astro · Tailwind CSS · TypeScript</sub>
-
-**[Visit the site](https://rubenitx.me/)** · [Source](https://github.com/rubenitx/rubenitx.github.io)
-
-<br clear="right" />
 
 ## Stack
 
@@ -146,4 +96,4 @@ My portfolio, case studies and print-ready CV in English and Spanish. There’s 
 
 ## Support my work
 
-If Stackshot or YouTubeTranscriber has saved you time, [sponsor my work on GitHub](https://github.com/sponsors/rubenitx). Your support helps me test fixes and maintain both tools. Bug reports and pull requests are always welcome, too.
+If Stackshot saves you time, [sponsor my work on GitHub](https://github.com/sponsors/rubenitx). Your support helps me reproduce bugs, test fixes and ship new releases. You can also [report an issue](https://github.com/rubenitx/stackshot/issues) or send a pull request.
